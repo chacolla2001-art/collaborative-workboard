@@ -55,7 +55,7 @@ export default function HomePage() {
         </div>
         <button
           onClick={() => setShowCreate(true)}
-          className="bg-violet-600 text-white px-4 py-2 rounded-lg hover:bg-violet-700 transition text-sm font-medium"
+          className="bg-brand-600 text-white px-4 py-2 rounded-lg hover:bg-brand-700 transition text-sm font-medium"
         >
           + Nuevo Tablero
         </button>
@@ -69,16 +69,16 @@ export default function HomePage() {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Nombre del tablero"
-              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-violet-500"
+              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500"
             />
             <input
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder="Descripción (opcional)"
-              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-violet-500"
+              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500"
             />
             <div className="flex gap-2">
-              <button onClick={createBoard} className="bg-violet-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-violet-700">
+              <button onClick={createBoard} className="bg-brand-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-brand-700">
                 Crear
               </button>
               <button onClick={() => setShowCreate(false)} className="border border-slate-300 px-4 py-2 rounded-lg text-sm hover:bg-slate-50">
@@ -95,7 +95,7 @@ export default function HomePage() {
           <p className="text-slate-400 text-lg mb-4">No tienes tableros aún</p>
           <button
             onClick={() => setShowCreate(true)}
-            className="bg-violet-600 text-white px-5 py-2.5 rounded-lg hover:bg-violet-700 transition"
+            className="bg-brand-600 text-white px-5 py-2.5 rounded-lg hover:bg-brand-700 transition"
           >
             Crear primer tablero
           </button>
@@ -109,7 +109,7 @@ export default function HomePage() {
             >
               <div className="flex items-start justify-between mb-2">
                 <Link href={`/boards/${board._id}`} className="flex-1">
-                  <h3 className="font-bold text-slate-900 group-hover:text-violet-600 transition">
+                  <h3 className="font-bold text-slate-900 group-hover:text-brand-600 transition">
                     {board.name}
                   </h3>
                 </Link>
@@ -132,7 +132,7 @@ export default function HomePage() {
               </div>
               <Link
                 href={`/boards/${board._id}`}
-                className="text-sm text-violet-600 hover:text-violet-800 font-medium"
+                className="text-sm text-brand-600 hover:text-brand-800 font-medium"
               >
                 Abrir tablero →
               </Link>

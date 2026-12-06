@@ -65,7 +65,7 @@ export default function AdminUsersPage() {
         <h1 className="text-2xl font-bold text-slate-900">Gestión de Usuarios</h1>
         <button
           onClick={() => setShowCreate(!showCreate)}
-          className="bg-violet-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-violet-700 transition"
+          className="bg-brand-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-brand-700 transition"
         >
           + Nuevo Usuario
         </button>
@@ -76,16 +76,16 @@ export default function AdminUsersPage() {
           <h2 className="font-semibold text-slate-900 mb-3">Crear Usuario</h2>
           {error && <div className="bg-red-50 text-red-600 text-sm rounded-lg px-4 py-2 mb-3">{error}</div>}
           <div className="grid sm:grid-cols-2 gap-3">
-            <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="Nombre" className="border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-violet-500" />
-            <input value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder="Email" type="email" className="border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-violet-500" />
-            <input value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} placeholder="Contraseña" type="password" className="border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-violet-500" />
-            <select value={form.role} onChange={(e) => setForm({ ...form, role: e.target.value })} className="border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-violet-500">
+            <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="Nombre" className="border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500" />
+            <input value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder="Email" type="email" className="border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500" />
+            <input value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} placeholder="Contraseña" type="password" className="border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500" />
+            <select value={form.role} onChange={(e) => setForm({ ...form, role: e.target.value })} className="border border-slate-300 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500">
               <option value="member">Miembro</option>
               <option value="admin">Administrador</option>
             </select>
           </div>
           <div className="flex gap-2 mt-3">
-            <button onClick={createUser} className="bg-violet-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-violet-700">Crear</button>
+            <button onClick={createUser} className="bg-brand-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-brand-700">Crear</button>
             <button onClick={() => setShowCreate(false)} className="border border-slate-300 px-4 py-2 rounded-lg text-sm hover:bg-slate-50">Cancelar</button>
           </div>
         </div>
@@ -108,7 +108,7 @@ export default function AdminUsersPage() {
               <tr key={u._id} className={!u.active ? "opacity-50" : ""}>
                 <td className="px-4 py-3">
                   <div className="flex items-center gap-2">
-                    <div className="w-7 h-7 rounded-full bg-violet-100 text-violet-700 flex items-center justify-center text-xs font-bold">
+                    <div className="w-7 h-7 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center text-xs font-bold">
                       {u.name.charAt(0).toUpperCase()}
                     </div>
                     {u.name}
@@ -116,7 +116,7 @@ export default function AdminUsersPage() {
                 </td>
                 <td className="px-4 py-3 text-slate-500">{u.email}</td>
                 <td className="px-4 py-3">
-                  <span className={`text-xs px-2 py-0.5 rounded-full font-medium ${u.role === "admin" ? "bg-violet-100 text-violet-700" : "bg-slate-100 text-slate-600"}`}>
+                  <span className={`text-xs px-2 py-0.5 rounded-full font-medium ${u.role === "admin" ? "bg-brand-100 text-brand-700" : "bg-slate-100 text-slate-600"}`}>
                     {u.role}
                   </span>
                 </td>

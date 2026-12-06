@@ -46,7 +46,7 @@ export default function AdminBoardsPage() {
             {boards.map((b) => (
               <tr key={b._id}>
                 <td className="px-4 py-3">
-                  <Link href={`/boards/${b._id}`} className="font-medium text-violet-600 hover:text-violet-800">
+                  <Link href={`/boards/${b._id}`} className="font-medium text-brand-600 hover:text-brand-800">
                     {b.name}
                   </Link>
                   {b.description && <p className="text-xs text-slate-400 mt-0.5">{b.description}</p>}

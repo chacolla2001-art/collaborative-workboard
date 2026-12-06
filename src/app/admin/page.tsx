@@ -24,13 +24,13 @@ export default function AdminDashboard() {
   if (!stats) {
     return (
       <div className="flex items-center justify-center min-h-[40vh]">
-        <div className="animate-spin w-8 h-8 border-4 border-violet-500 border-t-transparent rounded-full" />
+        <div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" />
       </div>
     );
   }
 
   const kpis = [
-    { label: "Tableros", value: stats.totalBoards, icon: <HiViewColumns className="text-2xl" />, color: "bg-violet-50 text-violet-700" },
+    { label: "Tableros", value: stats.totalBoards, icon: <HiViewColumns className="text-2xl" />, color: "bg-brand-50 text-brand-700" },
     { label: "Tareas", value: stats.totalTasks, icon: <HiClipboardDocumentList className="text-2xl" />, color: "bg-blue-50 text-blue-700" },
     { label: "Usuarios", value: stats.totalUsers, icon: <HiUsers className="text-2xl" />, color: "bg-emerald-50 text-emerald-700" },
     { label: "Urgentes", value: stats.tasksByPriority?.urgent || 0, icon: <HiExclamationTriangle className="text-2xl" />, color: "bg-red-50 text-red-700" },
@@ -90,7 +90,7 @@ export default function AdminDashboard() {
                   <span className="font-bold text-slate-900">{count}</span>
                   <div className="w-24 h-2 bg-slate-100 rounded-full overflow-hidden">
                     <div
-                      className="h-full rounded-full bg-violet-500"
+                      className="h-full rounded-full bg-brand-500"
                       style={{ width: `${Math.min(100, (count / stats.totalTasks) * 100)}%` }}
                     />
                   </div>

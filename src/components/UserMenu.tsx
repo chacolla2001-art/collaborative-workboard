@@ -22,8 +22,8 @@ export default function UserMenu() {
   if (!user) {
     return (
       <div className="flex gap-2 text-sm">
-        <Link href="/login" className="text-slate-300 hover:text-violet-400 transition">Iniciar Sesión</Link>
-        <Link href="/register" className="bg-violet-600 text-white px-3 py-1 rounded-lg hover:bg-violet-700 transition">Registro</Link>
+        <Link href="/login" className="text-slate-300 hover:text-brand-400 transition">Iniciar Sesión</Link>
+        <Link href="/register" className="bg-brand-600 text-white px-3 py-1 rounded-lg hover:bg-brand-700 transition">Registro</Link>
       </div>
     );
   }
@@ -34,7 +34,7 @@ export default function UserMenu() {
         onClick={() => setOpen(!open)}
         className="flex items-center gap-2 text-sm"
       >
-        <div className="w-8 h-8 rounded-full bg-violet-600 flex items-center justify-center text-white font-bold text-xs">
+        <div className="w-8 h-8 rounded-full bg-brand-600 flex items-center justify-center text-white font-bold text-xs">
           {user.name.charAt(0).toUpperCase()}
         </div>
         <span className="text-slate-300 hidden sm:block">{user.name}</span>
@@ -44,7 +44,7 @@ export default function UserMenu() {
           <div className="px-3 py-2 border-b border-slate-100">
             <p className="text-sm font-medium text-slate-900">{user.name}</p>
             <p className="text-xs text-slate-500">{user.email}</p>
-            <span className="text-[10px] bg-violet-100 text-violet-700 px-1.5 py-0.5 rounded-full uppercase font-bold">{user.role}</span>
+            <span className="text-[10px] bg-brand-100 text-brand-700 px-1.5 py-0.5 rounded-full uppercase font-bold">{user.role}</span>
           </div>
           {user.role === "admin" && (
             <Link href="/admin" className="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50" onClick={() => setOpen(false)}>

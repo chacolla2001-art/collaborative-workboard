@@ -180,7 +180,7 @@ export default function BoardPage() {
                         onChange={(e) => setNewTitle(e.target.value)}
                         onKeyDown={(e) => e.key === "Enter" && addTask(column)}
                         placeholder="Título de la tarea"
-                        className="w-full border border-slate-300 rounded-lg px-3 py-1.5 text-sm outline-none focus:ring-2 focus:ring-violet-500"
+                        className="w-full border border-slate-300 rounded-lg px-3 py-1.5 text-sm outline-none focus:ring-2 focus:ring-brand-500"
                       />
                       <div className="flex gap-2">
                         <select
@@ -203,7 +203,7 @@ export default function BoardPage() {
                       <div className="flex gap-2">
                         <button
                           onClick={() => addTask(column)}
-                          className="bg-violet-600 text-white px-3 py-1 rounded-lg text-xs hover:bg-violet-700 flex-1"
+                          className="bg-brand-600 text-white px-3 py-1 rounded-lg text-xs hover:bg-brand-700 flex-1"
                         >
                           Agregar
                         </button>
@@ -218,7 +218,7 @@ export default function BoardPage() {
                   ) : (
                     <button
                       onClick={() => setAddingTo(column)}
-                      className="w-full text-sm text-slate-400 hover:text-violet-600 hover:bg-slate-200 rounded-lg py-1.5 transition"
+                      className="w-full text-sm text-slate-400 hover:text-brand-600 hover:bg-slate-200 rounded-lg py-1.5 transition"
                     >
                       + Agregar tarea
                     </button>

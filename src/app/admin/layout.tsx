@@ -26,7 +26,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   }, [user, loading, router]);
 
   if (loading) {
-    return <div className="flex items-center justify-center min-h-[60vh]"><div className="animate-spin w-8 h-8 border-4 border-violet-500 border-t-transparent rounded-full" /></div>;
+    return <div className="flex items-center justify-center min-h-[60vh]"><div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" /></div>;
   }
 
   if (!user || user.role !== "admin") return null;
@@ -41,7 +41,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             href={link.href}
             className={`block px-3 py-2 rounded-lg text-sm transition ${
               pathname === link.href
-                ? "bg-violet-600 text-white"
+                ? "bg-brand-600 text-white"
                 : "text-slate-300 hover:bg-slate-800 hover:text-white"
             }`}
           >
